@@ -1,16 +1,71 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Hemanthhemu7/Hemanthhemu7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Hemanth M 👋
 
-Here are some ideas to get you started:
+**Final-Year BCA Student · Aspiring IT & Software Professional**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sapient College Of Commerce And Management · University of Mysore
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-hemanthhemu7.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hemanthhemu7.github.io)
+[![Email](https://img.shields.io/badge/Email-hemanthhemu7406%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hemanthhemu7406@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Hemanthhemu7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hemanthhemu7)
+
+</div>
+
+---
+
+### About Me
+
+- Final-year **Bachelor of Computer Applications (BCA)** student (6th Semester) at **Sapient College Of Commerce And Management**, University of Mysore.
+- Building practical projects with **Python**, **HTML**, **CSS**, and **JavaScript** to strengthen my programming and problem-solving skills.
+- Open to **entry-level IT roles** and **software development internships**.
+- Reach me at **[hemanthhemu7406@gmail.com](mailto:hemanthhemu7406@gmail.com)**.
+
+---
+
+### Skills & Tools
+
+**Languages & Web**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Data & Tools**
+
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/MS%20Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
+
+---
+
+### Featured Projects
+
+#### Web Applications
+
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **[IT Help Desk Management System](https://github.com/Hemanthhemu7/it-help-desk-management-system)** | Role-based ticket management dashboard with analytics, comments, notifications, activity log, CSV export, and JSON backup/restore. | [Live Demo](https://hemanthhemu7.github.io/it-help-desk-management-system/) · [Code](https://github.com/Hemanthhemu7/it-help-desk-management-system) |
+| **[Task Manager App](https://github.com/Hemanthhemu7/task-manager-app)** | Responsive task planner with priorities, due dates, overdue alerts, dark/light theme, search/filters, CSV export, and JSON backup/restore. | [Live Demo](https://hemanthhemu7.github.io/task-manager-app/) · [Code](https://github.com/Hemanthhemu7/task-manager-app) |
+| **[Job Application Tracker](https://github.com/Hemanthhemu7/job-application-tracker)** | Dashboard to track job applications, monitor interview progress, search/filter records, and persist data with Local Storage. | [Live Demo](https://hemanthhemu7.github.io/job-application-tracker/) · [Code](https://github.com/Hemanthhemu7/job-application-tracker) |
+| **[Student Management Web App](https://github.com/Hemanthhemu7/student-management-html)** | Clean CRUD web app to add, edit, search, sort, delete, and export student records as CSV. | [Live Demo](https://hemanthhemu7.github.io/student-management-html/) · [Code](https://github.com/Hemanthhemu7/student-management-html) |
+
+#### Python CLI Projects
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **[Python Expense Tracker](https://github.com/Hemanthhemu7/python-expense-tracker)** | CLI expense manager with JSON persistence, monthly reports, category summaries, TXT export, and backup/restore. | [Code](https://github.com/Hemanthhemu7/python-expense-tracker) |
+| **[Student Management System](https://github.com/Hemanthhemu7/student-management-system)** | Menu-driven CLI app to manage student records and marks with duplicate prevention and JSON storage. | [Code](https://github.com/Hemanthhemu7/student-management-system) |
+| **[Python Calculator](https://github.com/Hemanthhemu7/python-calculator)** | Interactive command-line calculator supporting basic arithmetic, percentage, power, input validation, and division-by-zero protection. | [Code](https://github.com/Hemanthhemu7/python-calculator) |
+
+---
+
+<div align="center">
+
+Check out my full portfolio at **[hemanthhemu7.github.io](https://hemanthhemu7.github.io)**
+
+</div>
