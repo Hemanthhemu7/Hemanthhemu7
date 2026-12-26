@@ -4,9 +4,10 @@
 
 **Final-Year BCA Student · Aspiring IT & Software Professional**
 
-Sapient College Of Commerce And Management · University of Mysore
+Sapient College Of Commerce And Management · University of Mysore · Mysuru, Karnataka
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hemanthhemu7.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hemanthhemu7.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hemanth%20M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemanth-m-0b1767440)
 [![Email](https://img.shields.io/badge/Email-hemanthhemu7406%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hemanthhemu7406@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Hemanthhemu7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hemanthhemu7)
 
@@ -16,10 +17,10 @@ Sapient College Of Commerce And Management · University of Mysore
 
 ### About Me
 
-- Final-year **Bachelor of Computer Applications (BCA)** student (6th Semester) at **Sapient College Of Commerce And Management**, University of Mysore.
-- Building practical projects with **Python**, **HTML**, **CSS**, and **JavaScript** to strengthen my programming and problem-solving skills.
+- Final-year **Bachelor of Computer Applications (BCA)** student (6th Semester) at **Sapient College Of Commerce And Management**, University of Mysore, based in **Mysuru, Karnataka**.
+- Building practical projects with **Python**, **Flask**, **SQLite**, **HTML**, **CSS**, and **JavaScript** — backed by automated **`pytest`** tests and **GitHub Actions CI**.
 - Open to **entry-level IT roles** and **software development internships**.
-- Reach me at **[hemanthhemu7406@gmail.com](mailto:hemanthhemu7406@gmail.com)**.
+- Reach me at **[hemanthhemu7406@gmail.com](mailto:hemanthhemu7406@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/hemanth-m-0b1767440)**.
 
 ---
 
@@ -60,12 +61,12 @@ Sapient College Of Commerce And Management · University of Mysore
 
 #### Full-Stack & Python Projects
 
-| Project | Description | Link |
+| Project | Description | Status & Link |
 | :--- | :--- | :--- |
-| **[Flask IT Help Desk](https://github.com/Hemanthhemu7/flask-help-desk)** | Full-stack ticket portal with Python Flask, SQLite, hashed passwords, RBAC, REST API, CSV export, `pytest` tests, and GitHub Actions CI. | [Code](https://github.com/Hemanthhemu7/flask-help-desk) |
-| **[Python Expense Tracker](https://github.com/Hemanthhemu7/python-expense-tracker)** | CLI expense manager with JSON persistence, monthly reports, category summaries, TXT export, and backup/restore. | [Code](https://github.com/Hemanthhemu7/python-expense-tracker) |
-| **[Student Management System](https://github.com/Hemanthhemu7/student-management-system)** | Menu-driven CLI app to manage student records and marks with duplicate prevention and JSON storage. | [Code](https://github.com/Hemanthhemu7/student-management-system) |
-| **[Python Calculator](https://github.com/Hemanthhemu7/python-calculator)** | Interactive command-line calculator supporting basic arithmetic, modulo, power, input validation, and division-by-zero protection. | [Code](https://github.com/Hemanthhemu7/python-calculator) |
+| **[Flask IT Help Desk](https://github.com/Hemanthhemu7/flask-help-desk)** | Full-stack ticket portal with Python Flask, SQLite, hashed passwords, RBAC, REST API, CSV export, and Render Blueprint config. | [![CI](https://github.com/Hemanthhemu7/flask-help-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/flask-help-desk/actions/workflows/ci.yml) [Code](https://github.com/Hemanthhemu7/flask-help-desk) |
+| **[Python Expense Tracker](https://github.com/Hemanthhemu7/python-expense-tracker)** | CLI expense manager with JSON persistence, monthly reports, category summaries, TXT export, and backup/restore. | [![CI](https://github.com/Hemanthhemu7/python-expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/python-expense-tracker/actions/workflows/ci.yml) [Code](https://github.com/Hemanthhemu7/python-expense-tracker) |
+| **[Student Management System](https://github.com/Hemanthhemu7/student-management-system)** | Menu-driven CLI app to manage student records and marks with duplicate prevention and JSON storage. | [![CI](https://github.com/Hemanthhemu7/student-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/student-management-system/actions/workflows/ci.yml) [Code](https://github.com/Hemanthhemu7/student-management-system) |
+| **[Python Calculator](https://github.com/Hemanthhemu7/python-calculator)** | Interactive command-line calculator supporting basic arithmetic, modulo, power, input validation, and division-by-zero protection. | [![CI](https://github.com/Hemanthhemu7/python-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/python-calculator/actions/workflows/ci.yml) [Code](https://github.com/Hemanthhemu7/python-calculator) |
 
 ---
 
