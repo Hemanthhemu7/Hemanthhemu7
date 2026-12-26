@@ -28,6 +28,8 @@ Sapient College Of Commerce And Management · University of Mysore
 **Languages & Web**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -35,6 +37,8 @@ Sapient College Of Commerce And Management · University of Mysore
 **Data & Tools**
 
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
@@ -54,13 +58,14 @@ Sapient College Of Commerce And Management · University of Mysore
 | **[Job Application Tracker](https://github.com/Hemanthhemu7/job-application-tracker)** | Dashboard to track job applications, monitor interview progress, search/filter records, and persist data with Local Storage. | [Live Demo](https://hemanthhemu7.github.io/job-application-tracker/) · [Code](https://github.com/Hemanthhemu7/job-application-tracker) |
 | **[Student Management Web App](https://github.com/Hemanthhemu7/student-management-html)** | Clean CRUD web app to add, edit, search, sort, delete, and export student records as CSV. | [Live Demo](https://hemanthhemu7.github.io/student-management-html/) · [Code](https://github.com/Hemanthhemu7/student-management-html) |
 
-#### Python CLI Projects
+#### Full-Stack & Python Projects
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
+| **[Flask IT Help Desk](https://github.com/Hemanthhemu7/flask-help-desk)** | Full-stack ticket portal with Python Flask, SQLite, hashed passwords, RBAC, REST API, CSV export, `pytest` tests, and GitHub Actions CI. | [Code](https://github.com/Hemanthhemu7/flask-help-desk) |
 | **[Python Expense Tracker](https://github.com/Hemanthhemu7/python-expense-tracker)** | CLI expense manager with JSON persistence, monthly reports, category summaries, TXT export, and backup/restore. | [Code](https://github.com/Hemanthhemu7/python-expense-tracker) |
 | **[Student Management System](https://github.com/Hemanthhemu7/student-management-system)** | Menu-driven CLI app to manage student records and marks with duplicate prevention and JSON storage. | [Code](https://github.com/Hemanthhemu7/student-management-system) |
-| **[Python Calculator](https://github.com/Hemanthhemu7/python-calculator)** | Interactive command-line calculator supporting basic arithmetic, percentage, power, input validation, and division-by-zero protection. | [Code](https://github.com/Hemanthhemu7/python-calculator) |
+| **[Python Calculator](https://github.com/Hemanthhemu7/python-calculator)** | Interactive command-line calculator supporting basic arithmetic, modulo, power, input validation, and division-by-zero protection. | [Code](https://github.com/Hemanthhemu7/python-calculator) |
 
 ---
 
