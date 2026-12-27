@@ -7,6 +7,7 @@
 Sapient College Of Commerce And Management · University of Mysore · Mysuru, Karnataka
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hemanthhemu7.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hemanthhemu7.github.io)
+[![Resume](https://img.shields.io/badge/Resume-View%20%2F%20Print%20PDF-10b981?style=for-the-badge&logo=readthedocs&logoColor=white)](https://hemanthhemu7.github.io/resume.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hemanth%20M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemanth-m-0b1767440)
 [![Email](https://img.shields.io/badge/Email-hemanthhemu7406%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hemanthhemu7406@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Hemanthhemu7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hemanthhemu7)
