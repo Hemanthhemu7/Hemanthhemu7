@@ -19,7 +19,7 @@ Sapient College Of Commerce And Management · University of Mysore · Mysuru, Ka
 ### About Me
 
 - Final-year **Bachelor of Computer Applications (BCA)** student (6th Semester) at **Sapient College Of Commerce And Management**, University of Mysore, based in **Mysuru, Karnataka**.
-- Building practical projects with **Python**, **Flask**, **SQLite**, **HTML**, **CSS**, and **JavaScript** — backed by automated **`pytest`** tests and **GitHub Actions CI**.
+- Building practical projects with **Python**, **FastAPI**, **Flask**, **React**, **SQLite**, **HTML**, **CSS**, and **JavaScript** — backed by automated **`pytest`** tests and **GitHub Actions CI**.
 - Open to **entry-level IT roles** and **software development internships**.
 - Reach me at **[hemanthhemu7406@gmail.com](mailto:hemanthhemu7406@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/hemanth-m-0b1767440)**.
 
@@ -30,7 +30,10 @@ Sapient College Of Commerce And Management · University of Mysore · Mysuru, Ka
 **Languages & Web**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -64,6 +67,7 @@ Sapient College Of Commerce And Management · University of Mysore · Mysuru, Ka
 
 | Project | Description | Status & Link |
 | :--- | :--- | :--- |
+| **[RightsFinder — Know Your Rights](https://github.com/Hemanthhemu7/RightsFinder)** | Full-stack AI LegalTech & Citizen Awareness platform grounded in Part III of the Indian Constitution (Articles 12–35) with hybrid TF-IDF RAG, strict guardrails, voice-enabled chatbot, interactive quiz, legal aid directory, downloads, and SQLite history. | [![CI](https://github.com/Hemanthhemu7/RightsFinder/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/RightsFinder/actions/workflows/ci.yml) [Live Demo](https://rightsfinder-frontend.onrender.com) · [API Docs](https://rightsfinder-backend.onrender.com/docs) · [Code](https://github.com/Hemanthhemu7/RightsFinder) |
 | **[Flask IT Help Desk](https://github.com/Hemanthhemu7/flask-help-desk)** | Full-stack ticket portal with Python Flask, SQLite, hashed passwords, RBAC, REST API, CSV export, deployed on Render. | [![CI](https://github.com/Hemanthhemu7/flask-help-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/flask-help-desk/actions/workflows/ci.yml) [Live Demo](https://flask-help-desk.onrender.com) · [Code](https://github.com/Hemanthhemu7/flask-help-desk) |
 | **[Python Expense Tracker](https://github.com/Hemanthhemu7/python-expense-tracker)** | CLI expense manager with JSON persistence, monthly reports, category summaries, TXT export, and backup/restore. | [![CI](https://github.com/Hemanthhemu7/python-expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/python-expense-tracker/actions/workflows/ci.yml) [Code](https://github.com/Hemanthhemu7/python-expense-tracker) |
 | **[Student Management System](https://github.com/Hemanthhemu7/student-management-system)** | Menu-driven CLI app to manage student records and marks with duplicate prevention and JSON storage. | [![CI](https://github.com/Hemanthhemu7/student-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/student-management-system/actions/workflows/ci.yml) [Code](https://github.com/Hemanthhemu7/student-management-system) |
